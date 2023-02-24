@@ -1,7 +1,7 @@
 # How to explain a query in oracle
 
 ### Example:
-* 
+* Say for an example
 ```bash
 EXPLAIN PLAN FOR UPDATE Tbl_XYZ SET LONG_WINDOW_COUNT=1, OTHER_MOTO_AVG_SPEED=1, OTHER_MOTO_STD_DEV=1, 
 OTHER_MOTO_CONFIDENCE=1, OTHER_MOTO_COUNT=1 WHERE LINK_ID=65423;
